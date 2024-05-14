@@ -1,7 +1,7 @@
 ## Project Description
 In my group, I was assigned to electrify the plunger of the pinball machine, which was previously a mechanical design where it was pulled back and a rubberband was used to launch the ball into play. I also decided which power supply would be optimal to use and implemented it in the desing. Finally I helped decorate by adding the LED lights. On this page, I will walk through the steps I took to complete these tasks.
 
-## Solenoid
+## 5V Solenoid
 First I had to decide if a 5V solenoid would have enough power to launch the ball into play. I order a 5V solenoid which had a force of about 40g/2mm and was able to draw around .65 amps when activated. The link to the solenoid can be found [here](https://www.amazon.com/dp/B013DR655A?psc=1&ref=ppx_yo2ov_dt_b_product_details) and a picture of the solenoid is dispalyed below. 
 
 <div align="center">
@@ -24,8 +24,11 @@ The diagram of how the 5V solenoid was tested is shown below. In this diagram th
   <p>5V Solenoid wiring diagram</p>
 </div>
 
+After wiring up the 5V solenoid, the code, which can be found in my github as ECE484, was uploaded to the Arduino board for testing. The code was designed to loop, switching the solenoid on, then waiting a second, then switching the solenoid off and waiting a second. It was found that the 5V solenoid worked well, but it did not have enough power to push the marble into play.
 
 
+## References
+https://core-electronics.com.au/guides/solenoid-control-with-arduino/
 
 
 
