@@ -4,10 +4,10 @@ In my group, I was assigned to electrify the plunger of the pinball machine, whi
 ## Solenoid
 First I had to decide if a 5V solenoid would have enough power to launch the ball into play. I order a 4.5V solenoid which had a force of about 40g/2mm and was able to draw around .65 amps when activated. The link to the solenoid can be found [here](https://www.amazon.com/dp/B013DR655A?psc=1&ref=ppx_yo2ov_dt_b_product_details) and a picture of the solenoid is dispalyed below. 
 
-![image](https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/e0ec2557-0627-436b-81fc-79a81792de08)
-
-4.5V Solenoid
-
+<div align="center">
+  <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/e0ec2557-0627-436b-81fc-79a81792de08" alt="4.5V Solenoid">
+  <p>4.5V Solenoid</p>
+</div>
 
 
 
