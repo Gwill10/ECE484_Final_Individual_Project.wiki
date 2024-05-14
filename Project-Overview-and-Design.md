@@ -9,7 +9,6 @@ First I had to decide if a 5V solenoid would have enough power to launch the bal
   <p>5V Solenoid</p>
 </div>
 
-# 5V Solenoid Components
 To control the soleniod with the arduino for testing there are still a couple components needed which are shown below.
 * [Arduino Uno](https://core-electronics.com.au/arduino-uno-r3.html)
 * [Breadboard](https://core-electronics.com.au/solderless-breadboard-830-tie-point-zy-102.html)
@@ -26,6 +25,10 @@ The diagram of how the 5V solenoid was tested is shown below. In this diagram th
 </div>
 
 After wiring up the 5V solenoid, this [code](https://github.com/Gwill10/ECE484_Final_Individual_Project/blob/main/ECE484_5V_Solenoid_Test.ino) was uploaded to the Arduino board for testing. The code was designed to loop, switching the solenoid on, then waiting a second, then switching the solenoid off and waiting a second. It was found that the 5V solenoid worked well, but it did not have enough power to push the marble into play.
+
+## 12V Solenoid
+
+
 
 
 ## References
