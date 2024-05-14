@@ -9,6 +9,9 @@ First I had to decide if a 5V solenoid would have enough power to launch the bal
   <p>4.5V Solenoid</p>
 </div>
 
+After simply hooking that solenoid up to the arduino and
+
+![image](https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/bf4b011b-ec20-4f56-befa-fbc3d394395c)
 
 
 
