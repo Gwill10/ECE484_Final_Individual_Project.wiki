@@ -1,8 +1,8 @@
 ### Welcome to the ECE484 Pinball Plunger Wiki!
 
-## [1. Project Proposal](https://github.com/Gwill10/ECE484_Final_Individual_Project/wiki/Project-Proposal)
+## [Project Proposal](https://github.com/Gwill10/ECE484_Final_Individual_Project/wiki/Project-Proposal)
 
-## Project Overview and Details
+## [Project Overview and Design](https://github.com/Gwill10/ECE484_Final_Individual_Project/wiki/Project-Overview-and-Design)
 
 ## Project Challenges
 
