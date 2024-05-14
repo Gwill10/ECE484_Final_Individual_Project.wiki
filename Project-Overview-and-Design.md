@@ -24,7 +24,7 @@ The diagram of how the 5V solenoid was tested is shown below. In this diagram th
   <p>5V Solenoid wiring diagram</p>
 </div>
 
-After wiring up the 5V solenoid, the code, which can be found in my github as ECE484, was uploaded to the Arduino board for testing. The code was designed to loop, switching the solenoid on, then waiting a second, then switching the solenoid off and waiting a second. It was found that the 5V solenoid worked well, but it did not have enough power to push the marble into play.
+After wiring up the 5V solenoid, this [code](https://github.com/Gwill10/ECE484_Final_Individual_Project/blob/main/ECE484_5V_Solenoid_Test.ino) was uploaded to the Arduino board for testing. The code was designed to loop, switching the solenoid on, then waiting a second, then switching the solenoid off and waiting a second. It was found that the 5V solenoid worked well, but it did not have enough power to push the marble into play.
 
 
 ## References
