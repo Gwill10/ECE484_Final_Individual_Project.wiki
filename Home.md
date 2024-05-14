@@ -4,7 +4,7 @@
 
 ## [Project Overview and Design](https://github.com/Gwill10/ECE484_Final_Individual_Project/wiki/Project-Overview-and-Design)
 
-## Project Challenges
+## [Project Challenges](https://github.com/Gwill10/ECE484_Final_Individual_Project/wiki/Project-Challenges)
 
 
 
