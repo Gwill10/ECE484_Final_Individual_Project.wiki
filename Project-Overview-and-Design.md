@@ -13,11 +13,12 @@ To control the soleniod with the arduino for testing there are still a couple co
 * [Arduino Uno](https://core-electronics.com.au/arduino-uno-r3.html)
 * [Breadboard](https://core-electronics.com.au/solderless-breadboard-830-tie-point-zy-102.html)
 * [5 x Jumper Wires](https://core-electronics.com.au/solderless-breadboard-jumper-cable-wires-75-pieces.html)
-* [220 ohm resistor](https://core-electronics.com.au/resistor-kit-1-4w-500-total.html)
+* [220 Ω resistor](https://core-electronics.com.au/resistor-kit-1-4w-500-total.html)
 * [1N4001 Diode](https://core-electronics.com.au/1n4001-diode-10-pack.html)
 * [TIP120 Power Transistors](https://core-electronics.com.au/tip120-power-darlington-transistors-3-pack.html)
 
-The diagram of how the 5V solenoid was tested is shown below. 
+The diagram of how the 5V solenoid was tested is shown below. In this diagram the 220 Ω resistor protects the circuit by limiting current. The diode is placed across the solenoid to protect against voltage spikes when the solenoid is turned off. Lastly the power transistor receives a signal from the Arduino to switch the solenoid on and off, allowing the Arduino to control a higher current required by the solenoid.
+
 <div align="center">
   <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/a8c4df7a-0a3c-4215-9f81-28167cd9fc9f" alt="5V Solenoid wiring diagram">
   <p>5V Solenoid wiring diagram</p>
