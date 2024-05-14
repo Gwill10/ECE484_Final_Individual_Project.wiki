@@ -6,6 +6,10 @@ For the plunger, I will attempt to use a servo motor, which will either block th
 * Servo Motor
 * Push button
 * 5V solenoid 
+* Resistors 
+* Mosfet
+* Breadboard
+* Jumper Wires
 * Possibly 12V solenoid and 12V power supply
 
 
