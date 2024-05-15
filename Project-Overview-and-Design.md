@@ -63,15 +63,20 @@ Shown below is the final design of the circuit with the solenoid. In the image t
   <p>Circuit with 12V solenoid</p>
 </div>
 
-Once the final design of the circuit was complete I took out the push button that was orginally in the circuit and soldered a larger button that could be connected to the side of the pinball machine which is shown below.
+Once the final design of the circuit was complete I took out the push button that was orginally in the circuit and soldered a larger button that could be connected to the side of the pinball machine which is shown below. When the button is pressed the solenoid is activated and a ball is launched into play.
 <div align="center">
   <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/1d656cb4-5e8e-4776-bf7b-efbfa3c9f01c" alt="ECE484_Pinball_Button" width="600">
   <p>Push button to activate plunger</p>
 </div>
 
-
 ## LED Lights
-Once I finished the
+After completing the design of the plunger, I turned my attention to enhancing the pinball machine with additional features. I decided to incorporate LED lights around the interior to create a visually striking and engaging experience for the user. I connected to light lights straight to the breadboard which supplied power to the plunger. The wiring diagram is shown below. 
+
+<div align="center">
+  <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/9cb59937-3b9e-478e-b119-fbafd4c0e612" alt="ECE484 Pinball Machine">
+  <p>ECE484 Pinball Machine</p>
+</div>
+
 
 
 ## References
