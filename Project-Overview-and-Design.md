@@ -1,5 +1,5 @@
 ## Project Description
-In my group, I was assigned to electrify the plunger of the pinball machine, which was previously a mechanical design where it was pulled back and a rubberband was used to launch the ball into play. I also decided which power supply would be optimal to use and implemented it in the desing. Finally I helped decorate by adding the LED lights. On this page, I will walk through the steps I took to complete these tasks.
+In my group, I was assigned to electrify the plunger of the pinball machine, which was previously a mechanical design where it was pulled back and a rubberband was used to launch the ball into play. I also decided which power supply would be optimal to use and implemented it in the desing. Finally I helped decorate by adding the LEDs. On this page, I will walk through the steps I took to complete these tasks.
 
 ## 5V Solenoid
 First I had to decide if a 5V solenoid would have enough power to launch the ball into play. I order a 5V solenoid which had a force of about 40g/2mm and was able to draw around .65 amps when activated. The link to the solenoid can be found [here](https://www.amazon.com/dp/B013DR655A?psc=1&ref=ppx_yo2ov_dt_b_product_details) and a picture of the solenoid is dispalyed below. 
@@ -70,20 +70,23 @@ Once the final design of the circuit was complete I took out the push button tha
 </div>
 
 ## LED Lights
+### Wiring Description
 After completing the design of the plunger, I turned my attention to enhancing the pinball machine with additional features. I decided to incorporate LED's around the interior to create a visually striking and engaging experience for the user. I connected to light lights straight to the breadboard which supplied power to the plunger. The wiring diagram is shown below. 
 
 <div align="center">
   <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/9cb59937-3b9e-478e-b119-fbafd4c0e612" alt="ECE484 Pinball Machine">
   <p>Wiring diagram with LED's</p>
 </div>
- 
+
+### Final product 
 Below is an image of the pinball machine with the LED's attached.
 <div align="center">
   <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/968e7f47-78c7-4502-a1fe-8e7f0ef40674" alt="ECE484 Pinball LED's" width="600">
   <p>Pinball machine with LED's</p>
 </div>
 
-
+### LED Power Problem
+One issue I encountered while implementing the LEDs was insufficient power from the power supply. After connecting the LEDs, I tested the plunger and noticed that the lights would sometimes turn off when the plunger was activated. This indicated that the power supply lacked the necessary amperage, especially since the flippers were also going to be connected to it. To address this, I upgraded to a 12V | 5A power supply from the previous 12V | 2A supply to ensure adequate power for all components.
 
 ## References
 https://core-electronics.com.au/guides/solenoid-control-with-arduino/
