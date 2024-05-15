@@ -79,8 +79,8 @@ After completing the design of the plunger, I turned my attention to enhancing t
  
 Below is an image of the pinball machine with the LED's attached.
 <div align="center">
-  <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/971984df-9ac2-4493-9e99-be865878bed2" alt="ECE484 Pinball Machine" width="600">
-  <p>Piball machine with LED's</p>
+  <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/968e7f47-78c7-4502-a1fe-8e7f0ef40674" alt="ECE484 Pinball LED's" width="400">
+  <p>Pinball machine with LED's</p>
 </div>
 
 
