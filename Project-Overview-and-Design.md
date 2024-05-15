@@ -70,11 +70,17 @@ Once the final design of the circuit was complete I took out the push button tha
 </div>
 
 ## LED Lights
-After completing the design of the plunger, I turned my attention to enhancing the pinball machine with additional features. I decided to incorporate LED lights around the interior to create a visually striking and engaging experience for the user. I connected to light lights straight to the breadboard which supplied power to the plunger. The wiring diagram is shown below. 
+After completing the design of the plunger, I turned my attention to enhancing the pinball machine with additional features. I decided to incorporate LED's around the interior to create a visually striking and engaging experience for the user. I connected to light lights straight to the breadboard which supplied power to the plunger. The wiring diagram is shown below. 
 
 <div align="center">
   <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/9cb59937-3b9e-478e-b119-fbafd4c0e612" alt="ECE484 Pinball Machine">
   <p>Wiring diagram with LED's</p>
+</div>
+ 
+Below is an image of the pinball machine with the LED's attached.
+<div align="center">
+  <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/971984df-9ac2-4493-9e99-be865878bed2" alt="ECE484 Pinball Machine" width="600">
+  <p>Piball machine with LED's</p>
 </div>
 
 
