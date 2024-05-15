@@ -58,6 +58,7 @@ Here are the components needed to control the 12V solenoid
 
 ## References
 https://core-electronics.com.au/guides/solenoid-control-with-arduino/
+
 https://www.youtube.com/watch?v=nwVRMU9grSI&t=569s
 
 
