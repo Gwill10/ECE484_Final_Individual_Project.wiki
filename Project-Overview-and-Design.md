@@ -69,6 +69,9 @@ Once the final design of the circuit was complete, I took out the push button th
   <p>Push button to activate plunger</p>
 </div>
 
+### Plunger Demo Video
+https://youtube.com/shorts/v7n4OeOehnQ?feature=share
+
 ## LED Lights
 ### Wiring Description
 After completing the design of the plunger, I turned my attention to enhancing the pinball machine with additional features. I decided to incorporate LEDs around the interior to create a visually striking and engaging experience for the user. I connected the lights straight to the breadboard, which supplied power to the plunger. The wiring diagram is shown below. 
