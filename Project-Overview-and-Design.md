@@ -37,7 +37,7 @@ Since the 5V solenoid did not end up working, I ordered a 12V solenoid and a 12V
   <p>12V Solenoid wiring diagram</p>
 </div>
 
-### Circuit Problem
+### Circuit Problem with New Solution
 The problem that I encountered with this circuit is that the push button has 2A flowing through it when the soleiod is activated, and it is not rated for that amount of current. This caused the push button to burn out after a couple presses. This problem could be solved by purchasing a button that is rated for 2A, but there is also another solution, which I have shown in the wiring diagram below.
 
 <div align="center">
