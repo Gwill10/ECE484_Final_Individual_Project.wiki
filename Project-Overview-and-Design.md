@@ -86,7 +86,7 @@ Below is an image of the pinball machine with the LED's attached.
 </div>
 
 ### LED Power Problem
-One issue I encountered while implementing the LEDs was insufficient power from the power supply. After connecting the LEDs, I tested the plunger and noticed that the lights would sometimes turn off when the plunger was activated. This indicated that the power supply lacked the necessary amperage, especially since the flippers were also going to be connected to it. To address this, I upgraded to a 12V | 5A power supply from the previous 12V | 2A supply to ensure adequate power for all components.
+One issue I encountered while implementing the LEDs was insufficient power from the power supply. After connecting the LEDs, I tested the plunger and noticed that the lights would sometimes turn off when the plunger was activated. This indicated that the power supply lacked the necessary amperage, especially since the flippers were also going to be connected to it. To address this, I upgraded to a [12V | 5A power supply](https://www.amazon.com/dp/B01GEA8PQA?psc=1&ref=ppx_yo2ov_dt_b_product_details) from the previous [12V | 2A supply](https://www.amazon.com/dp/B077PW5JC3?psc=1&ref=ppx_yo2ov_dt_b_product_details) to ensure adequate power for all components.
 
 ## References
 https://core-electronics.com.au/guides/solenoid-control-with-arduino/
