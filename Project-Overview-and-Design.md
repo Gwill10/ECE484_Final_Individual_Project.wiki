@@ -13,7 +13,7 @@ First I had to decide if a 5V solenoid would have enough power to launch the bal
 To control the soleniod with the arduino for testing there are still a couple components needed which are shown below.
 * [Arduino Uno](https://core-electronics.com.au/arduino-uno-r3.html)
 * [Breadboard](https://core-electronics.com.au/solderless-breadboard-830-tie-point-zy-102.html)
-* [5 x Jumper Wires](https://core-electronics.com.au/solderless-breadboard-jumper-cable-wires-75-pieces.html)
+* [Jumper Wires](https://core-electronics.com.au/solderless-breadboard-jumper-cable-wires-75-pieces.html)
 * [220 Ω resistor](https://core-electronics.com.au/resistor-kit-1-4w-500-total.html)
 * [1N4001 Diode](https://core-electronics.com.au/1n4001-diode-10-pack.html)
 * [TIP120 Power Transistors](https://core-electronics.com.au/tip120-power-darlington-transistors-3-pack.html)
@@ -31,19 +31,30 @@ After wiring up the 5V solenoid, this [code](https://github.com/Gwill10/ECE484_F
 
 ## 12V Solenoid
 ### Solenoid Wiring Description
-Since the 5V solenoid did not end up working, I ordered a 12V solenoid and a 12V 2A power supply that could be plugged into an outlet. I found a helpful [tutorial](https://www.youtube.com/watch?v=nwVRMU9grSI&t=569s) on YouTube that showed how to control a 12V solenoid with an Arduino. After watching the tutorial, I found that it would be better to not use an Arduino for this and just use a push button, which would trigger the solenoid. A diode was used in the circuit to protect the other components from voltage spikes caused by the solenoid. When the current flowing through the solenoid, which is an inductive load, is suddenly interrupted, the collapsing magnetic field generates a high-voltage spike in the opposite direction of the original current flow. This phenomenon is known as back electromotive force (back EMF). The didode in the circuit was placed in reverse, so if there is normal current flowing through the circuit, it does nothing, but if current starts flowing backwards, then the diode stops that current by essentially short-circuiting the solenoid.
+Since the 5V solenoid did not end up working, I ordered a 12V solenoid and a 12V | 2A power supply that could be plugged into an outlet. I found a helpful [tutorial](https://www.youtube.com/watch?v=nwVRMU9grSI&t=569s) on YouTube that showed how to control a 12V solenoid with an Arduino. After watching the tutorial, I found that it would be better to not use an Arduino for this and just use a push button, which would trigger the solenoid. A diode was used in the circuit to protect the other components from voltage spikes caused by the solenoid. When the current flowing through the solenoid, which is an inductive load, is suddenly interrupted, the collapsing magnetic field generates a high-voltage spike in the opposite direction of the original current flow. This phenomenon is known as back electromotive force (back EMF). The didode in the circuit was placed in reverse, so if there is normal current flowing through the circuit, it does nothing, but if current starts flowing backwards, then the diode stops that current by essentially short-circuiting the solenoid.
 <div align="center">
   <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/a8b15c34-2185-4da7-bf13-62a1379dbeaa" alt="12V Solenoid wiring diagram">
   <p>12V Solenoid wiring diagram</p>
 </div>
 
 ### Circuit Problem with New Solution
-The problem that I encountered with this circuit is that the push button has 2A flowing through it when the soleiod is activated, and it is not rated for that amount of current. This caused the push button to burn out after a couple presses. This problem could be solved by purchasing a button that is rated for 2A, but there is also another solution, which I have shown in the wiring diagram below.
+The problem that I encountered with this circuit is that the push button has 2A flowing through it when the soleiod is activated, and it is not rated for that amount of current. This caused the push button to burn out after a couple presses. This problem could be solved by purchasing a button that is rated for 2A, but there is also another solution, which I have shown in the wiring diagram below. The solution was to add a MOSFET which is a type of transistor used for amplifying or switching electronic signals. It has three terminals: the gate, drain, and source. By applying a voltage to the gate, you can control the current flow between the drain and source. So the MOSFET allows us to send a small amount of current to one pin which then controls a large amount of current through another pin. This allows the push button to control the soleniod without the full 2A flowing through it.
 
 <div align="center">
   <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/5de723a9-5cf1-42d5-93f5-2944f56965ec" alt="12V Solenoid wiring diagram">
   <p>12V Solenoid wiring diagram with MOSFET</p>
 </div>
+
+### Components
+Here are the components needed to control the 12V solenoid
+* [Breadboard](https://core-electronics.com.au/solderless-breadboard-830-tie-point-zy-102.html)
+* [Jumper Wires](https://core-electronics.com.au/solderless-breadboard-jumper-cable-wires-75-pieces.html)
+* [Logic Level MOSFET](https://www.amazon.com/dp/B07WQWLL34?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+* [Push Button](https://www.amazon.com/Gikfun-6x6x5mm-Switch-Button-Arduino/dp/B00R17XUFC/ref=sr_1_3?crid=26S0GONOCOPCE&dib=eyJ2IjoiMSJ9.UnZlPAYRTmzRv8kXcUMgHIG8r1Rrm3GDYmrQnEs_uY8tCXqcbe7AL7ZT0l2t-8bD4XJi3bpUlm_64Dau7qE3XW_UaKYYrhFwLV6v_cASqXQXb70uFnKgSt7NnfscL9i4luAAzDlfKMVAC9oIzDpakvyy_MGP3vnrz0ZPtfs1QdskIVRnLKSwd--37P6kn15BpQXVbfUjUxiNpVwm8v5Q566Vl1p-wzZGv-7DWu5L4popkSyT6DHyJR3EdJ__n24qLWIGaC01ZHAeRqeV8O4UDNlh7HOiJcvPDNV3NEOqunM.jRuVocGrbWl3wyenRTjnNhs5fYBNMgEBC9oN1v_G8CI&dib_tag=se&keywords=arduino+push+button&qid=1715741766&s=industrial&sprefix=arduino+push+button%2Cindustrial%2C94&sr=1-3)
+* [Flyback Diode](https://www.amazon.com/MIC-Silastic-Junction-Standard-Rectifier/dp/B07GQCSC7G)
+* [10 kΩ Resistors](https://www.amazon.com/EDGELEC-Resistor-Tolerance-Multiple-Resistance/dp/B07QJB31M7/ref=sr_1_1_sspa?crid=2LKYFIA8Z9OZA&dib=eyJ2IjoiMSJ9.6LwS_eL7GUDzrQTHCbHoUhtgD75BE--f41K6RaSHsn44TNW0hac5sCANpl2l7pFhM3tHH9NEEG20bus5FYftDi74R2L55jBfD6DnxeibygG9h_AwMcJwHt9BIwnaomKBmKYNAqQWey28pwYSdTeNlIEp9ymbDTa9NWUjEW7FfiAhno4g777yDOdAlEzv5s0_akLPp74JqmrovrMvJhKHQl3WWwxIc2w2xV8ml90EP0Tmo7Xw9zngygc-jlRrYlB5eRj0666VNuu17r9VEwRuEJBeqN3CAnPtYmvmM2mdHns.n7b2tXwFjN0HdRhNzIhGft_9U5ChZ1KsUk26n_zEE84&dib_tag=se&keywords=10k+ohm+resistor&qid=1715741832&s=industrial&sprefix=10+kohm+resistot%2Cindustrial%2C97&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)
+* [12V | 2A Power Supply](https://www.amazon.com/dp/B077PW5JC3?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+* [12V Solenoid](https://www.amazon.com/FainWan-Electromagnet-JF-0530B-keepping-Solenoid/dp/B09L6ZXY61/ref=sr_1_2_sspa?dib=eyJ2IjoiMSJ9.BIP5V2fUDPePrM6d4OLKlvUrOb-dE5Xj3JJXpxAnVo88ip-A6KeZVd_-Tg8aPkEpHX3tDru0UmpwJ_qDoEnenQSHzM8N6LdNBzwRCJTM2vBoWXe3UGGzFB32Egq-Coa3AgzjI_vc-O1CSuElJZ9ifjgZwd1rOjBuc4l-blPTwgYUyuBTm9ileuQQoXkEqQ7ZQmsjpUlu_B_s7DkaUvN8hGJ-moSzfQ2L62vdfI_DmHU.qnmfzhChmKAKCqPfaQZHk8glwgoGcffK31mKzuO224s&dib_tag=se&keywords=12v+solenoid&qid=1715741701&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)
 
 ## References
 https://core-electronics.com.au/guides/solenoid-control-with-arduino/
