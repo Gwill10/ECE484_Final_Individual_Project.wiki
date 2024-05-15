@@ -58,7 +58,7 @@ Here are the components needed to control the 12V solenoid
 
 ### Final Circuit
 <div align="center">
-  <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/120fb940-4e10-41a0-b0c2-c61b0294f54a" alt="Circuit with 12V solenoid" width="400">
+  <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/120fb940-4e10-41a0-b0c2-c61b0294f54a" alt="Circuit with 12V solenoid" width="400" style="transform: rotate(90deg);">
   <p>Circuit with 12V solenoid</p>
 </div>
 ## References
