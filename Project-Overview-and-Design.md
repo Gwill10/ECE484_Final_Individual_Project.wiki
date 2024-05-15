@@ -56,7 +56,11 @@ Here are the components needed to control the 12V solenoid
 * [12V | 2A Power Supply](https://www.amazon.com/dp/B077PW5JC3?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 * [12V Solenoid](https://www.amazon.com/FainWan-Electromagnet-JF-0530B-keepping-Solenoid/dp/B09L6ZXY61/ref=sr_1_2_sspa?dib=eyJ2IjoiMSJ9.BIP5V2fUDPePrM6d4OLKlvUrOb-dE5Xj3JJXpxAnVo88ip-A6KeZVd_-Tg8aPkEpHX3tDru0UmpwJ_qDoEnenQSHzM8N6LdNBzwRCJTM2vBoWXe3UGGzFB32Egq-Coa3AgzjI_vc-O1CSuElJZ9ifjgZwd1rOjBuc4l-blPTwgYUyuBTm9ileuQQoXkEqQ7ZQmsjpUlu_B_s7DkaUvN8hGJ-moSzfQ2L62vdfI_DmHU.qnmfzhChmKAKCqPfaQZHk8glwgoGcffK31mKzuO224s&dib_tag=se&keywords=12v+solenoid&qid=1715741701&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)
 
-
+### Final Circuit
+<div align="center">
+  <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/120fb940-4e10-41a0-b0c2-c61b0294f54a" alt="Circuit with 12V solenoid">
+  <p>Circuit with 12V solenoid</p>
+</div>
 ## References
 https://core-electronics.com.au/guides/solenoid-control-with-arduino/
 
