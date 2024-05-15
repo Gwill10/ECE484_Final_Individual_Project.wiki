@@ -29,7 +29,10 @@ After wiring up the 5V solenoid, this [code](https://github.com/Gwill10/ECE484_F
 ## 12V Solenoid
 
 
-
+<div align="center">
+  <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/5de723a9-5cf1-42d5-93f5-2944f56965ec" alt="12V Solenoid wiring diagram">
+  <p>12V Solenoid wiring diagram</p>
+</div>
 
 ## References
 https://core-electronics.com.au/guides/solenoid-control-with-arduino/
