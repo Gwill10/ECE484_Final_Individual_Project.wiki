@@ -9,6 +9,7 @@ First I had to decide if a 5V solenoid would have enough power to launch the bal
   <p>5V Solenoid</p>
 </div>
 
+### Components
 To control the soleniod with the arduino for testing there are still a couple components needed which are shown below.
 * [Arduino Uno](https://core-electronics.com.au/arduino-uno-r3.html)
 * [Breadboard](https://core-electronics.com.au/solderless-breadboard-830-tie-point-zy-102.html)
