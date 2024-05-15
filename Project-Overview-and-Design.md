@@ -63,8 +63,15 @@ Shown below is the final design of the circuit with the solenoid. In the image t
   <p>Circuit with 12V solenoid</p>
 </div>
 
-## LED Lights
+Once the final design of the circuit was complete I took out the push button that was orginally in the circuit and soldered a larger button that could be connected to the side of the pinball machine which is shown below.
+<div align="center">
+  <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/1d656cb4-5e8e-4776-bf7b-efbfa3c9f01c" alt="ECE484_Pinball_Button" width="600">
+  <p>Push button to activate plunger</p>
+</div>
 
+
+## LED Lights
+Once I finished the
 
 
 ## References
