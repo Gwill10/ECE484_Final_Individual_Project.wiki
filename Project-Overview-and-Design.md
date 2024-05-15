@@ -74,7 +74,7 @@ After completing the design of the plunger, I turned my attention to enhancing t
 
 <div align="center">
   <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/9cb59937-3b9e-478e-b119-fbafd4c0e612" alt="ECE484 Pinball Machine">
-  <p>ECE484 Pinball Machine</p>
+  <p>Wiring diagram with LED's</p>
 </div>
 
 
