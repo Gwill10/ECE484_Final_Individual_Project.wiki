@@ -58,9 +58,10 @@ Here are the components needed to control the 12V solenoid
 
 ### Final Circuit
 <div align="center">
-  <img src="![IMG_1124 1720](https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/121e277a-a606-409c-b2a9-f72b06effd2a)" alt="Circuit with 12V solenoid" width="400">
+  <img src="https://github.com/Gwill10/ECE484_Final_Individual_Project/assets/94477072/121e277a-a606-409c-b2a9-f72b06effd2a" alt="Circuit with 12V solenoid" width="400">
   <p>Circuit with 12V solenoid</p>
 </div>
+
 
 ## References
 https://core-electronics.com.au/guides/solenoid-control-with-arduino/
